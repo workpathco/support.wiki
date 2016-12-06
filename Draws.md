@@ -1,6 +1,6 @@
 # Scheduling a Draw
 ## Create New Appointment
-> Login via POST /token
+_Login via POST /token_
 > Note that you will obtain the "access_token" needed bellow when logging in, and the token will expire in 15 minutes unless refreshed. (See: User Accounts and Login Sessions)
 
 URL: POST https://api-demo.iggbo.com/appointments
@@ -8,7 +8,7 @@ Headers:
 * Authorization:Bearer {{access_token}}
 * Content-Type:application/json
 
-> Body format is RAW in style of JSON
+_Body format is RAW in style of JSON_
 
 The example is formatted as a JSON Command and a comment explaining each attribute.
 
