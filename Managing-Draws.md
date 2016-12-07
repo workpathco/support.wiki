@@ -36,7 +36,7 @@ Headers:
 
 
   "subject": {   
-**Object can be created with the appointment or retrieve existing subject(s) via "id":"[id]"**  
+**Object created with the appointment**  
     "first_name": "Test",  
     "last_name": "Patient",  
     "dob": "1977-03-01",  
