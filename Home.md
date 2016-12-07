@@ -6,4 +6,4 @@ If you have any questions or comments feel free to reach us at [support@iggbo.co
 
 ## Topics
 * [API - User Accounts and Login Sessions (In Progress)](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
-* [API - Manageing Draws (In progress)](https://github.com/iggbo/support/wiki/Manageing-Draws)
+* [API - Managing Draws (In progress)](https://github.com/iggbo/support/wiki/Manageing-Draws)
