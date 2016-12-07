@@ -59,19 +59,6 @@ Headers:
         }  
     ],  
 
-
-    "tags": [     
-**Retrieve mentioning existing tag(s)via "id":"[id]", Tag per object.**  
-      {  
-        "id":1001  
-      },  
-      {  
-      	"id":1002  
-      },  
-      {  
-      	"id":1003  
-      }  
-    ]  
   },  
 
 
