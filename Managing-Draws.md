@@ -24,13 +24,13 @@ URL: POST https://api-demo.iggbo.com/appointments
 ```
   "location": {    
     "label": "Home",   
-    "street": "2575 Homeview Dr",    
+    "street": 1234 Simpleton Dr",    
     "street2": "Suite 101",  
     "city": "Richmond",  
     "state": "Virginia",  
     "zip": "23294",  
     "country": "United States",  
-    "phone": "8044207151"  
+    "phone": "8048888888"  
   },  
 ```
 * Subject is created with the appointment
@@ -38,22 +38,22 @@ URL: POST https://api-demo.iggbo.com/appointments
 * Street2 is Optional.
 ```
   "subject": {   
-    "first_name": "Test",  
-    "last_name": "Patient",  
+    "first_name": "John",  
+    "last_name": "Coleman",  
     "dob": "1977-03-01",  
-    "gender": "undisclosed",  
-    "phone": "718-321-1234",  
-    "email": "iggbodiam@yopmail.com", 
+    "gender": "Male",  
+    "phone": "1233211234",  
+    "email": "johnc@example.com", 
     "addresses": [    
       {  
         "label": "Home",  
-        "street": "2575 Homeview Dr",  
+        "street": "1234 Simpleton Dr",  
         "street2": "Suite 101",  
         "city": "Richmond",  
         "state": "Virginia",  
         "zip": "23294",  
         "country": "United States",  
-        "phone": "8044207151"  
+        "phone": "8048888888"  
         }  
     ],  
 
