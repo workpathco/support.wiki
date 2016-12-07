@@ -75,4 +75,3 @@ URL: POST https://api-demo.iggbo.com/appointments
 }     
 ```
 ---
-Check out the Apiary documentation if you don't find what you're looking for here, or contact [support@iggbo.com](mailto:support@iggbo.com) for questions or concerns.
