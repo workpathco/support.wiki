@@ -1,4 +1,4 @@
-#### Understanding Login Sessions
+## Understanding Login Sessions
 ##### Creating Access Token
 * POST https://api-demo.iggbo.com/token
 * **Authorization**
@@ -36,7 +36,7 @@ _Type: x-www-form-urlencoded_
 * **Response**
 _Same as access_token response._
 
-#### What can you do?
+## What can you do?
 _We'll display what is possible for the Role: Everyone which the Generic permissions for everyone using our API_
 * **Information you can obtain through API**
   * Information about your orgnaization
