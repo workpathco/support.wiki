@@ -75,5 +75,72 @@ URL: POST https://api-demo.iggbo.com/appointments
   ]  
 }     
 ```
+
+Full Example
+
+```
+POST /appointments HTTP/1.1
+Host: api-demo.iggbo.com
+Authorization: Basic ZGVtb25zdHJhdGlvbi1jcmVkZW50aWFsOmRlbW9wYXNzd29yZA==
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: fe0547ff-250f-3215-2deb-7d2f9b0b833e
+
+{
+  "type": "Single",
+  "time": "2016-09-23T18:25:43.511Z",
+  "location": {
+    
+    "label": "Home",
+    "street": "123 Fourth St",
+    "street2": "Suite 101",
+    "city": "Richmond",
+    "state": "Virginia",
+    "zip": "10001",
+    "country": "United States",
+    "phone": "718-321-1234",
+    "latitude": 37.540725,
+    "longitude": -77.436048
+  },
+  "subject": {
+    
+    "first_name": "Joseph",
+    "last_name": "Schmoseph",
+    "dob": "1977-06-01",
+    "gender": "female",
+    "phone": "718-321-1234",
+    "email": "testguy@example.com",
+    "addresses": [
+      {
+      
+        "label": "Home",
+        "street": "123 Fourth St",
+        "street2": "Suite 101",
+        "city": "Richmond",
+        "state": "Virginia",
+        "zip": "10001",
+        "country": "United States",
+        "phone": "718-321-1234",
+        "latitude": 37.540725,
+        "longitude": -77.436048
+      }
+    ],
+    "tags": [
+      {
+        "id": 1001,
+        "name": "Centrifuge"
+       
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": 1001
+    }
+  ]
+}
+
+
+```
 ---
 Check out the Apiary documentation if you don't find what you're looking for here, or contact [support@iggbo.com](mailto:support@iggbo.com) for questions or concerns.
