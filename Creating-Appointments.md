@@ -81,10 +81,10 @@ Full Example
 ```
 POST /appointments HTTP/1.1
 Host: api-demo.iggbo.com
-Authorization: Basic ZGVtb25zdHJhdGlvbi1jcmVkZW50aWFsOmRlbW9wYXNzd29yZA==
+Authorization: Basic ZGVtb25zdHJhdGlvbsdfdeW50aWFsOmRlbW9wYXNzd29yZA==
 Content-Type: application/json
 Cache-Control: no-cache
-Postman-Token: fe0547ff-250f-3215-2deb-7d2f9b0b833e
+Postman-Token: fe0547ff-250f-3dse-2deb-7d2f9b0b833e
 
 {
   "type": "Single",
