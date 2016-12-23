@@ -143,7 +143,7 @@ Postman-Token: fe0547ff-250f-3dse-2deb-7d2f9b0b833e
 
 ```
 
-This service will create the appointment in the Iggbo system which will then get to work to send the appointment to qualified specialists in the area who can accept the appointment.  All appointments updates can then be shared back into your system via a webhook.
+This service will create the appointment in the Iggbo system which will then get to work to send the appointment to qualified specialists in the area who can accept the appointment.  All appointment updates can then be shared back into your system via a webhook.
 
 Check out the full Appointment documentation [here] (http://docs.iggboapi.apiary.io/#reference/appointments/appointment-collection/create-new-appointment)
 
