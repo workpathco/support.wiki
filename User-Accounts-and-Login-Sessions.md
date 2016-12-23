@@ -31,6 +31,21 @@ _Assuming everything above is good and confirmed you will get a response contain
   * refresh_token_expires_at
   * token_type
 
+```
+{
+  "access_token": "3c7be997-39b2-474e-b345-f6083dd13629",
+  "refresh_token": "8317027c-1c64-43a5-9d9a-57299b5d0ad6",
+  "access_token_expires_at": "2016-12-23T16:24:56.239Z",
+  "refresh_token_expires_at": "2016-12-25T16:09:56.239Z",
+  "user_id": 1004,
+  "token_type": "Bearer"
+}
+
+```
+
+
+
+
 ##### Refresh Token
 _Similar to creating an access_token but without the use of your user information, this is useful for extending your sessions without re-supplying your user information automatically_
 * POST https://api-demo.iggbo.com/token
@@ -44,26 +59,3 @@ _Type: x-www-form-urlencoded_
 
 * **Response**
 _Same as access_token response._
-
-## What can you do?
-_We'll display what is possible for the Role: Everyone which the Generic permissions for everyone using our API_
-* **Information you can obtain through API**
-  * Information about your orgnaization
-  * Published appointments.
-  * List of all equipments.
-* You can retrieve and edit entries created by you
-  * Appointments
-
-* **Retrieve and Edit User Specific Information**
-_Get specific information about your user (you have to be logged in as the user you want to obtain the information for)._
-  * User
-  * Vendor
-  * PSC
-  * Inventory
-
-*  **Create New entities:**
-   * Devices
-   * Update Location
-   * Upload Profile Picture
-   * Upload Documents
-   * Assign People to your organization
