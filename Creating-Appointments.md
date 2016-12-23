@@ -10,8 +10,8 @@ URL: POST https://api-demo.iggbo.com/appointments
 * Content-Type:application/json
 
 ##### Body
-* format is RAW in style of JSON the following examples includes explaination of each attribute.  
-* Type can be any of Single/Event/IOP, is case-sensetive.
+* format is RAW in style of JSON the following examples includes explanation of each attribute.  
+* Type can be any of Single/Event/IOP, is case-sensitive.
 ```
 {  
   "type": "Single", 
@@ -60,7 +60,7 @@ URL: POST https://api-demo.iggbo.com/appointments
 
   },  
 ```
-* Mutliple services can be retrieved as multiple objects in array. via  "id":"[id]"
+* Services are the services or tests to be performed.  For the services, an ID is required and can be looked up via the [Services](http://docs.iggboapi.apiary.io/#reference/services-and-procedures/service/retrieve-service) API.
 ```
   "services": [   
     {  
