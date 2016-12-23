@@ -12,14 +12,16 @@ _Type: x-www-form-urlencoded_
   * scope: userapp
   * grant_type: password
 
-`POST /token HTTP/1.1
+```
+POST /token HTTP/1.1
 Host: api-demo.iggbo.com
 Authorization: Basic ZGVtb25zdHJhdGlvbi1jcmVkZW50aWFsOmRlbW9wYXNzd29yZA==
 Content-Type: application/x-www-form-urlencoded
 Cache-Control: no-cache
 Postman-Token: 52eda7fc-e384-d28e-2d01-198fc3cad01e
 
-username=pbotomist%40example.com&password=DemoPassword&scope=userapp&grant_type=password`
+username=pbotomist%40example.com&password=DemoPassword&scope=userapp&grant_type=password
+```
 
 * **Response**
 _Assuming everything above is good and confirmed you will get a response containing the tokens you need to use for all your requests throughout the API session._
