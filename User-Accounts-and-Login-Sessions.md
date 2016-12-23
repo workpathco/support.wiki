@@ -13,7 +13,7 @@ _Type: x-www-form-urlencoded_
   * grant_type: password
 
 * **Response**
-_Once the above is confirmed you will get a response containg the tokens you need to use for all your requests throughout the API session._
+_Assuming everything above is good and confirmed you will get a response containing the tokens you need to use for all your requests throughout the API session._
 
   * **access_token**   //use that on all requests in the header section in the format of "Authorization:Bearer {{access_token}}
   * **refresh_token** //you will need that for Refresh Token to maintain your session's uptime.
