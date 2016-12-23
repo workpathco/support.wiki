@@ -9,8 +9,8 @@ While we have a full API, the basic component of most integrations revolve aroun
 
 ## Let's get started:
 
-Step 1. [User Accounts and Login Sessions](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
-Step 2. [Managing Draws](https://github.com/iggbo/support/wiki/Managing-Draws)
+1. [User Accounts and Login Sessions](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
+2. [Managing Draws](https://github.com/iggbo/support/wiki/Managing-Draws)
 
 
 [View Iggbo's Full API Documentation] (http://docs.iggboapi.apiary.io/)
