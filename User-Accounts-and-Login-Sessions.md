@@ -1,5 +1,5 @@
 ## Understanding Login Sessions
-##### Creating Access Token
+##### First, you'll need to create an Access Token
 * POST https://api-demo.iggbo.com/token
 * **Authorization**
 Type: Basic Auth
