@@ -1,6 +1,8 @@
 #### Logging in
 You will need to use the Access token created in our first step: [Creating Access Tokens](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
 
+*If needed, you can find the full Appointment documentation [here](http://docs.iggboapi.apiary.io/#reference/appointments)
+
 #### Creating an Appointment
 URL: POST https://api-demo.iggbo.com/appointments
 ##### Headers:
