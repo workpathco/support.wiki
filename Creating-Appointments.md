@@ -1,6 +1,5 @@
 #### Logging in
-* Login via POST /token*
-* You will obtain the "access_token" needed bellow when logging in, and the token will expire in 15 minutes unless refreshed. (See: User Accounts and Login Sessions)*
+You will need to use the Access token created in our first step: [Creating Access Tokens](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
 
 #### Creating an Appointment
 URL: POST https://api-demo.iggbo.com/appointments
