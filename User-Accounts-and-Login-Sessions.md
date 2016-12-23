@@ -59,3 +59,6 @@ _Type: x-www-form-urlencoded_
 
 * **Response**
 _Same as access_token response._
+
+
+## [Next, let's create an Appointment] (https://github.com/iggbo/support/wiki/Creating-Appointments)
