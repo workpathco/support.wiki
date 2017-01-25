@@ -39,8 +39,7 @@ URL: POST https://api-demo.iggbo.com/appointments
 * Street2 is Optional.
 ```
   "subject": {   
-    "first_name": "John",  
-    "last_name": "Coleman",  
+    "name": "John Coleman",  
     "dob": "1977-03-01",  
     "gender": "Male",  
     "phone": "1233211234",  
