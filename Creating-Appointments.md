@@ -103,8 +103,7 @@ Postman-Token: fe0547ff-250f-3dse-2deb-7d2f9b0b833e
   },
   "subject": {
     
-    "first_name": "Joseph",
-    "last_name": "Schmoseph",
+    "name": "Joseph Coleman",
     "dob": "1977-06-01",
     "gender": "female",
     "phone": "718-321-1234",
