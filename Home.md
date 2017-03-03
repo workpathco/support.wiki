@@ -11,7 +11,7 @@ If you have any questions or comments feel free to reach us at [support@iggbo.co
 ## Let's get started:
 
 1. [Getting API Access](https://github.com/iggbo/support/wiki/User-Accounts-and-Login-Sessions)
-2. [Creating Appointments](https://github.com/iggbo/support/wiki/Managing-Draws)
+2. [Creating Appointments](https://github.com/iggbo/support/wiki/Creating-Appointments)
 
 
 [View Iggbo's Full API Documentation] (http://docs.iggboapi.apiary.io/)
